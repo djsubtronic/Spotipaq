@@ -1,4 +1,4 @@
-# Spotipaq
+# Spotify for Windows XP
 
 Spotipaq is an unofficial Spotify desktop client for Windows XP, written with low-end, pre-SSE x86 computers in mind. It was developed and tested on a Compaq Armada 7400 with a 366 MHz Pentium II running Windows XP SP3.
 
